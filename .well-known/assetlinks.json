@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aistudio.calmledger.vkpwmx",
+      "sha256_cert_fingerprints": [
+        "8B:70:20:75:15:1A:0E:FC:F2:04:C8:C7:B6:5B:90:C9:44:BD:7A:99:4B:08:CD:AA:1F:CF:FF:04:F5:E8:2B:D2",
+        "7C:12:CB:BF:72:94:3D:FA:13:A3:08:32:08:63:8D:0D:0A:32:39:57:0D:2E:A9:C0:17:39:0E:BD:70:88:E8:C7",
+        "7F:0A:41:BC:5A:CA:A5:4F:4D:41:B1:3D:C1:BE:28:BC:62:A9:10:2E:8F:50:9E:B7:73:70:9B:7D:B5:35:F3:70"
+      ]
+    }
+  }
+]
