@@ -3394,8 +3394,6 @@ rubiconproject.com, 19938, RESELLER, 0bfd66d529a55807
 
 rubiconproject.com, 20086, RESELLER
 
-rubiconproject.com, 20086, RESELLER, 0bfd66d529a5
-
 rubiconproject.com, 20416, RESELLER, 0bfd66d529a55807
 
 rubiconproject.com, 20744, RESELLER, 0bfd66d529a55807
@@ -4512,8 +4510,6 @@ ushareit.com, lcb555b3bc8667a09a, RESELLER
 
 ushareit.com, LCfafa51927e71233e, RESELLER
 
-verve.com, 15503, RESELLER, 0c8f5958fc2d627
-
 verve.com, 15503, RESELLER, 0c8f5958fc2d6270
 
 verve.com,14592,RESELLER,0c8f5958fc2d6270
@@ -4894,8 +4890,6 @@ yahoo.com,59262,RESELLER,e1a5b5b6e3255540
 
 yahoo.com,59318,RESELLER,e1a5b5b6e3255540
 
-yandex.com, 302446435, DIRECT
-
 yandex.com, 63904735, RESELLER
 
 yandex.com,94923424,RESELLER
@@ -5010,7 +5004,7 @@ Pubnative.net, 1008770, RESELLER, d641df8625486a7b
 
 advlion.com, 3144, RESELLER
 
-zmaticoo.com ,114122,RESELLER
+zmaticoo.com,114122,RESELLER
 
 admatic.de, ade-pub-1044423220, RESELLER, uufps1dh5stc6euk
 
